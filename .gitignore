@@ -1,0 +1,9 @@
+# node
+frontend/node_modules/
+frontend/dist/
+
+# local env (not committed - has localhost backend URL)
+frontend/.env
+
+# vscode
+.vscode/
